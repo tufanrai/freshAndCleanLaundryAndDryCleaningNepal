@@ -1,9 +1,9 @@
 // All real business details live here. Edit this one file to update the whole site.
 
 // TODO: replace with the shop's real numbers (digits only for whatsapp, e.g. "9779812345678").
-export const PHONE_DISPLAY = "+977 98XXXXXXXX";
-export const PHONE_TEL = "+97798XXXXXXXX";
-export const WHATSAPP = "97798XXXXXXXX";
+export const PHONE_DISPLAY = "+977 9704524133";
+export const PHONE_TEL = "01-5923657";
+export const WHATSAPP = "9779704524133";
 
 export const business = {
   name: "Fresh & Clean Laundry & Dry Cleaning",
